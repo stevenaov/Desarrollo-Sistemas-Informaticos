@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar - Rescate de animales</title>
+</head>
+<body>
+    <header>
+        <h1>Rescate y adopción de animales</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reportar.html">Reportar</a></li>
+                <li><a href="rescates.html">Rescates</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Reportar un animal</h2>
+            <article>
+                <h3>Datos del reporte</h3>
+                <p>Completa los datos del animal.</p>
+                <form action="rescates.html" method="get">
+                    <fieldset>
+                        <legend>Datos del animal</legend>
+                        <p>
+                            <label for="titulo">Nombre o título del caso:</label><br>
+                            <input type="text" id="titulo" name="titulo" required>
+                        </p>
+                        <p>
+                            <label for="categoria">Categoría:</label><br>
+                            <select id="categoria" name="categoria" required>
+                                <option value="">Seleccione</option>
+                                <option value="perro">Perros</option>
+                                <option value="gato">Gatos</option>
+                                <option value="fauna-silvestre">Fauna Silvestre</option>
+                            </select>
+                        </p>
+                        <p>
+                            <label for="ubicacion">Ubicación:</label><br>
+                            <input type="text" id="ubicacion" name="ubicacion" required>
+                        </p>
+                        <p>
+                            <label for="fecha">Fecha:</label><br>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </p>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Urgencia médica</legend>
+                        <input type="radio" id="alta" name="urgencia" value="alta" required>
+                        <label for="alta">Alta</label>
+                        <input type="radio" id="media" name="urgencia" value="media" required>
+                        <label for="media">Media</label>
+                        <input type="radio" id="baja" name="urgencia" value="baja" required>
+                        <label for="baja">Baja</label>
+                    </fieldset>
+                    <p>
+                        <label for="descripcion">Descripción del animal:</label><br>
+                        <textarea id="descripcion" name="descripcion" rows="4" cols="35" required></textarea>
+                    </p>
+                    <fieldset>
+                        <legend>Datos del reportante</legend>
+                        <p>
+                            <label for="reportante">Tu nombre:</label><br>
+                            <input type="text" id="reportante" name="reportante" required>
+                        </p>
+                        <p>
+                            <label for="correo">Correo:</label><br>
+                            <input type="email" id="correo" name="correo" required>
+                        </p>
+                    </fieldset>
+                    <p>
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpiar</button>
+                    </p>
+                </form>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>Steven Alejandro Ortiz Vite</p>
+    </footer>
+</body>
+</html>
