@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Rescate de animales</title>
+  <link rel="stylesheet" href="../../Actividad5/ui-kit/style.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+</head>
+<body>
+  <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido</a>
+
+  <header class="encabezado-sitio">
+    <div class="contenedor encabezado-interior">
+      <a class="marca" href="index.html">
+        <img class="marca-logo" src="assets/img/logo.svg" alt="Logo del refugio: huella de un animal" width="46" height="46">
+        <span>
+          <strong class="marca-titulo">Rescate y adopción de animales</strong>
+          <span class="marca-subtitulo">Panel de control del refugio</span>
+        </span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-lista">
+          <li><a class="nav-enlace" href="index.html" aria-current="page">Inicio</a></li>
+          <li><a class="nav-enlace" href="reportar.html">Reportar</a></li>
+          <li><a class="nav-enlace" href="rescates.html">Rescates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="contenedor">
+    <section class="hero-panel" aria-labelledby="titulo-bienvenida">
+      <div class="hero-texto">
+        <h1 id="titulo-bienvenida">Bienvenido al refugio</h1>
+        <p class="texto-suave">
+          Aquí puedes registrar un nuevo reporte de rescate, revisar el estado de atención de cada animal
+          y consultar qué casos están listos para adopción.
+        </p>
+      </div>
+      <div class="hero-acciones">
+        <a class="btn btn-primario" href="reportar.html">Reportar un animal</a>
+        <a class="btn btn-secundario" href="rescates.html">Ver rescates</a>
+      </div>
+    </section>
+
+    <section class="bloque-panel" aria-labelledby="titulo-resumen">
+      <h2 id="titulo-resumen">Resumen de los casos</h2>
+      <div class="grid-kpis">
+        <div class="card card-kpi">
+          <span class="card-kpi-numero">5</span>
+          <span class="card-kpi-etiqueta">Total de casos</span>
+        </div>
+        <div class="card card-kpi kpi-error">
+          <span class="card-kpi-numero">1</span>
+          <span class="card-kpi-etiqueta">Reportado</span>
+        </div>
+        <div class="card card-kpi kpi-info">
+          <span class="card-kpi-numero">1</span>
+          <span class="card-kpi-etiqueta">Rescatado</span>
+        </div>
+        <div class="card card-kpi kpi-advertencia">
+          <span class="card-kpi-numero">1</span>
+          <span class="card-kpi-etiqueta">En Tratamiento</span>
+        </div>
+        <div class="card card-kpi kpi-secundario">
+          <span class="card-kpi-numero">1</span>
+          <span class="card-kpi-etiqueta">Adopción</span>
+        </div>
+        <div class="card card-kpi kpi-exito">
+          <span class="card-kpi-numero">1</span>
+          <span class="card-kpi-etiqueta">Adoptado</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-dashboard" aria-label="Seguimiento y políticas de adopción">
+      <article class="card">
+        <div class="card-encabezado">
+          <h2>Casos que requieren atención</h2>
+          <span class="badge badge-alta">3 activos</span>
+        </div>
+        <div class="card-cuerpo">
+          <ul class="lista-prioritarios">
+            <li>
+              <div class="prioritario-info">
+                <strong>R001 — Luna (Perro)</strong>
+                <span>Parque central · Sin asignar</span>
+              </div>
+              <span class="badge badge-alta">Alta</span>
+            </li>
+            <li>
+              <div class="prioritario-info">
+                <strong>R002 — Milo (Gato)</strong>
+                <span>Barrio norte · Veterinario 1</span>
+              </div>
+              <span class="badge badge-media">Media</span>
+            </li>
+            <li>
+              <div class="prioritario-info">
+                <strong>R003 — Iguana (Fauna Silvestre)</strong>
+                <span>Zona del río · Voluntario 1</span>
+              </div>
+              <span class="badge badge-info">Rescatado</span>
+            </li>
+          </ul>
+        </div>
+        <div class="card-pie">
+          <span class="texto-suave">Actualizado con los 5 registros base</span>
+          <a class="btn btn-contorno" href="rescates.html">Ir al listado</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-encabezado">
+          <h2>Adopciones</h2>
+          <span class="badge badge-neutro">Normativa</span>
+        </div>
+        <div class="card-cuerpo">
+          <p>Los perros y gatos que completan su evaluación y recuperación pueden pasar a la etapa de adopción responsable.</p>
+          <div class="alerta alerta-advertencia" role="status">
+            <strong>Importante:</strong> La fauna silvestre no se ofrece en adopción; tras ser estabilizada se coordina su reubicación con la autoridad ambiental.
+          </div>
+          <div class="alerta alerta-exito" role="status">
+            <strong>Disponible ahora:</strong> Nina (R004, Gato) se encuentra en estado de Adopción.
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor pie-interior">
+      <p>Steven Alejandro Ortiz Vite</p>
+      <p>Sistema de Control de Rescate y Adopción Animal — UTM 2026-2</p>
+    </div>
+  </footer>
+</body>
+</html>

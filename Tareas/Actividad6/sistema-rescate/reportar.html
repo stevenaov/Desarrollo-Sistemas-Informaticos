@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportar - Rescate de animales</title>
+  <link rel="stylesheet" href="../../Actividad5/ui-kit/style.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+</head>
+<body>
+  <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido</a>
+
+  <header class="encabezado-sitio">
+    <div class="contenedor encabezado-interior">
+      <a class="marca" href="index.html">
+        <img class="marca-logo" src="assets/img/logo.svg" alt="Logo del refugio: huella de un animal" width="46" height="46">
+        <span>
+          <strong class="marca-titulo">Rescate y adopción de animales</strong>
+          <span class="marca-subtitulo">Panel de control del refugio</span>
+        </span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-lista">
+          <li><a class="nav-enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav-enlace" href="reportar.html" aria-current="page">Reportar</a></li>
+          <li><a class="nav-enlace" href="rescates.html">Rescates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="contenedor">
+    <section class="bloque-panel" aria-labelledby="titulo-reportar">
+      <h1 id="titulo-reportar">Reportar un animal</h1>
+      <p class="texto-suave">Completa los datos del animal y tu información de contacto para coordinar la atención.</p>
+
+      <div class="layout-formulario">
+        <article class="card">
+          <div class="card-encabezado">
+            <h2>Datos del reporte</h2>
+            <span class="badge badge-info">Campos obligatorios</span>
+          </div>
+          <div class="card-cuerpo">
+            <form action="rescates.html" method="get">
+              <fieldset class="grupo-fieldset">
+                <legend>Datos del animal</legend>
+                <div class="grid-campos">
+                  <div class="grupo-campo">
+                    <label class="campo-etiqueta" for="titulo">Nombre o título del caso</label>
+                    <input class="campo-control" type="text" id="titulo" name="titulo" placeholder="Ej. Cachorro en avenida principal" required>
+                  </div>
+                  <div class="grupo-campo">
+                    <label class="campo-etiqueta" for="categoria">Categoría</label>
+                    <select class="campo-control" id="categoria" name="categoria" required>
+                      <option value="">Seleccione</option>
+                      <option value="perro">Perros</option>
+                      <option value="gato">Gatos</option>
+                      <option value="fauna-silvestre">Fauna Silvestre</option>
+                    </select>
+                  </div>
+                  <div class="grupo-campo">
+                    <label class="campo-etiqueta" for="ubicacion">Ubicación</label>
+                    <input class="campo-control" type="text" id="ubicacion" name="ubicacion" placeholder="Sector, calle o referencia visible" required>
+                  </div>
+                  <div class="grupo-campo">
+                    <label class="campo-etiqueta" for="fecha">Fecha</label>
+                    <input class="campo-control" type="date" id="fecha" name="fecha" required>
+                  </div>
+                  <div class="grupo-campo campo-completo">
+                    <label class="campo-etiqueta" for="descripcion">Descripción del animal</label>
+                    <textarea class="campo-control" id="descripcion" name="descripcion" rows="4" placeholder="Describe color, tamaño aproximado y si presenta heridas visibles." required></textarea>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="grupo-fieldset">
+                <legend>Urgencia médica</legend>
+                <div class="opciones-radio">
+                  <label class="opcion-radio" for="alta">
+                    <input type="radio" id="alta" name="urgencia" value="alta" required>
+                    <span>Alta</span>
+                  </label>
+                  <label class="opcion-radio" for="media">
+                    <input type="radio" id="media" name="urgencia" value="media" required>
+                    <span>Media</span>
+                  </label>
+                  <label class="opcion-radio" for="baja">
+                    <input type="radio" id="baja" name="urgencia" value="baja" required>
+                    <span>Baja</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="grupo-fieldset">
+                <legend>Datos del reportante</legend>
+                <div class="grid-campos">
+                  <div class="grupo-campo">
+                    <label class="campo-etiqueta" for="reportante">Tu nombre</label>
+                    <input class="campo-control" type="text" id="reportante" name="reportante" placeholder="Nombre y apellido" required>
+                  </div>
+                  <div class="grupo-campo">
+                    <label class="campo-etiqueta" for="correo">Correo</label>
+                    <input class="campo-control" type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="fila-acciones">
+                <button class="btn btn-primario" type="submit">Enviar reporte</button>
+                <button class="btn btn-secundario" type="reset">Limpiar</button>
+                <a class="btn btn-contorno" href="rescates.html">Cancelar</a>
+              </div>
+            </form>
+          </div>
+        </article>
+
+        <aside class="card" aria-label="Recomendaciones antes de reportar">
+          <div class="card-encabezado">
+            <h2>Guía rápida de prioridad</h2>
+          </div>
+          <div class="card-cuerpo">
+            <div class="alerta alerta-error">
+              <strong>Alta:</strong> sangrado, atropello o riesgo inmediato en la vía.
+            </div>
+            <div class="alerta alerta-advertencia">
+              <strong>Media:</strong> deshidratación, cojera leve o animal desorientado.
+            </div>
+            <div class="alerta alerta-exito">
+              <strong>Baja:</strong> animal resguardado temporalmente en espera de evaluación.
+            </div>
+            <h3 class="mt-4">Antes de acercarte</h3>
+            <ol class="lista-pasos">
+              <li>Mantén una distancia prudente si el animal muestra miedo.</li>
+              <li>No manipules fauna silvestre sin apoyo capacitado.</li>
+              <li>Indica una referencia exacta para agilizar la llegada.</li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor pie-interior">
+      <p>Steven Alejandro Ortiz Vite</p>
+      <p>Sistema de Control de Rescate y Adopción Animal — UTM 2026-2</p>
+    </div>
+  </footer>
+</body>
+</html>

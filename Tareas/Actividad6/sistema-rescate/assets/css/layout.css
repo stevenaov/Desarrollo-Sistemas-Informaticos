@@ -1,0 +1,346 @@
+/* ==========================================================================
+   Layout adaptable - Sistema de Control de Rescate y Adopción Animal
+   Autor: Steven Alejandro Ortiz Vite | UTM - Desarrollo de Sistemas Informáticos
+   Unidad 3 - Actividad #6 (Flexbox, CSS Grid y Media Queries)
+   Complementa la hoja reutilizable ../../Actividad5/ui-kit/style.css
+   ========================================================================== */
+
+/* Estructura general de altura completa */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Cabecera de sección / bienvenida (Flexbox) */
+.hero-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-5);
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  padding: var(--esp-5) var(--esp-6);
+  box-shadow: var(--sombra-sm);
+  margin-bottom: var(--esp-5);
+}
+
+.hero-texto {
+  max-width: 62ch;
+}
+
+.hero-texto p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-3);
+  flex-shrink: 0;
+}
+
+/* Rejilla de indicadores del Dashboard (CSS Grid) */
+.bloque-panel {
+  margin-bottom: var(--esp-5);
+}
+
+.grid-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--esp-4);
+}
+
+/* Dos columnas en escritorio para paneles informativos */
+.grid-dashboard {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: var(--esp-5);
+  align-items: start;
+}
+
+.lista-prioritarios {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lista-prioritarios li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-3);
+  padding: var(--esp-3) 0;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.lista-prioritarios li:first-child {
+  padding-top: 0;
+}
+
+.lista-prioritarios li:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.prioritario-info strong {
+  display: block;
+}
+
+.prioritario-info span {
+  font-size: var(--texto-xs);
+  color: var(--color-texto-suave);
+}
+
+/* Formulario adaptable (reportar.html) */
+.layout-formulario {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  gap: var(--esp-5);
+  align-items: start;
+}
+
+.grid-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--esp-4);
+}
+
+.campo-completo {
+  grid-column: 1 / -1;
+}
+
+.lista-pasos {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: var(--texto-sm);
+}
+
+.lista-pasos li {
+  margin-bottom: var(--esp-2);
+}
+
+.lista-pasos li:last-child {
+  margin-bottom: 0;
+}
+
+/* Barra superior y resumen de listado (rescates.html) */
+.barra-listado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-3);
+  margin-bottom: var(--esp-4);
+}
+
+.barra-listado p {
+  margin: 0;
+}
+
+.leyenda-estados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
+  margin-top: var(--esp-4);
+}
+
+.nota-accion {
+  margin-top: var(--esp-5);
+}
+
+.nota-accion-cuerpo {
+  justify-content: space-between;
+}
+
+.pie-interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-2);
+}
+
+/* ==========================================================================
+   Breakpoint Tablet: 768px a 1023px
+   ========================================================================== */
+@media (max-width: 1023px) {
+  .hero-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .grid-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-dashboard,
+  .layout-formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .tabla th,
+  .tabla td {
+    padding: 0.65rem 0.6rem;
+    font-size: var(--texto-xs);
+  }
+}
+
+/* ==========================================================================
+   Breakpoint Móvil: menor a 768px
+   - Menú de navegación en columna vertical
+   - Formularios y tabla al 100% del ancho sin desbordamiento horizontal
+   ========================================================================== */
+@media (max-width: 767px) {
+  .encabezado-interior {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--esp-3);
+  }
+
+  .nav-lista {
+    flex-direction: column;
+    width: 100%;
+    gap: var(--esp-2);
+  }
+
+  .nav-enlace {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 44px;
+    background-color: rgba(255, 255, 255, 0.12);
+  }
+
+  #contenido-principal {
+    padding-top: var(--esp-4);
+  }
+
+  .hero-panel {
+    padding: var(--esp-4);
+  }
+
+  .hero-acciones,
+  .hero-acciones .btn {
+    width: 100%;
+  }
+
+  .grid-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--esp-3);
+  }
+
+  .card-kpi {
+    padding: var(--esp-3) var(--esp-4);
+  }
+
+  .card-encabezado,
+  .card-cuerpo,
+  .card > .card-pie {
+    padding-left: var(--esp-4);
+    padding-right: var(--esp-4);
+  }
+
+  .grupo-fieldset {
+    padding: var(--esp-3) var(--esp-4);
+  }
+
+  .grid-campos {
+    grid-template-columns: 1fr;
+    gap: var(--esp-3);
+  }
+
+  .opciones-radio {
+    flex-direction: column;
+  }
+
+  .opcion-radio {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .barra-listado .btn {
+    width: 100%;
+  }
+
+  /* Transformación de la tabla en tarjetas apiladas al 100% (cero scroll horizontal) */
+  .tabla-responsiva thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .tabla-responsiva,
+  .tabla-responsiva caption,
+  .tabla-responsiva tbody,
+  .tabla-responsiva tr,
+  .tabla-responsiva th,
+  .tabla-responsiva td {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-responsiva tbody tr {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-md);
+    background-color: var(--color-superficie);
+    box-shadow: var(--sombra-sm);
+    margin-bottom: var(--esp-3);
+    padding: var(--esp-2) var(--esp-3);
+  }
+
+  .tabla-responsiva tbody tr:last-child {
+    margin-bottom: 0;
+  }
+
+  .tabla-responsiva tbody th,
+  .tabla-responsiva tbody td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--esp-3);
+    text-align: right;
+    padding: 0.48rem 0;
+    font-size: var(--texto-sm);
+    border-bottom: 1px dashed var(--color-borde);
+  }
+
+  .tabla-responsiva tbody td:last-child {
+    border-bottom: none;
+  }
+
+  .tabla-responsiva tbody th::before,
+  .tabla-responsiva tbody td::before {
+    content: attr(data-label);
+    font-weight: 700;
+    font-size: var(--texto-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--color-texto-suave);
+    text-align: left;
+  }
+
+  .pie-interior {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Ajuste extra para teléfonos muy angostos */
+@media (max-width: 359px) {
+  .grid-kpis {
+    grid-template-columns: 1fr;
+  }
+}
