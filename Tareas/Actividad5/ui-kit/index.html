@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Kit - Sistema de Rescate y Adopción Animal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido</a>
+
+  <header class="encabezado-sitio">
+    <div class="contenedor encabezado-interior">
+      <a class="marca" href="index.html">
+        <img class="marca-logo" src="assets/img/logo.svg" alt="Logo del refugio: huella de un animal" width="46" height="46">
+        <span>
+          <strong class="marca-titulo">Rescate y adopción de animales</strong>
+          <span class="marca-subtitulo">Design System / UI Kit en CSS3 puro</span>
+        </span>
+      </a>
+      <nav aria-label="Secciones del catálogo de componentes">
+        <ul class="nav-lista">
+          <li><a class="nav-enlace" href="#colores" aria-current="page">Colores</a></li>
+          <li><a class="nav-enlace" href="#botones">Botones</a></li>
+          <li><a class="nav-enlace" href="#formularios">Formularios</a></li>
+          <li><a class="nav-enlace" href="#tarjetas">Tarjetas</a></li>
+          <li><a class="nav-enlace" href="#alertas">Badges y alertas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="contenedor">
+    <section class="intro-kit" aria-labelledby="titulo-kit">
+      <h1 id="titulo-kit">Librería de componentes visuales (UI Kit)</h1>
+      <p>
+        Catálogo base en <strong>CSS3 puro</strong> creado para unificar colores, tipografía, controles de
+        formulario, tarjetas de casos y etiquetas de urgencia del sistema de control de rescates y adopciones
+        animales.
+      </p>
+      <p class="texto-suave">
+        Todos los estilos se definen en <code>style.css</code> con variables en <code>:root</code> y
+        <code>box-sizing: border-box</code>, sin depender de frameworks externos.
+      </p>
+    </section>
+
+    <section id="colores" class="seccion-kit" aria-labelledby="titulo-colores">
+      <h2 id="titulo-colores">1. Paleta de colores corporativa y tipografía</h2>
+      <p class="texto-suave">
+        Tokens declarados dentro de <code>:root</code> para mantener contraste legible y reutilización en todas las vistas.
+      </p>
+      <div class="rejilla-paleta">
+        <div class="muestra-color">
+          <div class="muestra-bloque bg-primario"></div>
+          <div class="muestra-info">
+            <strong>Primario</strong>
+            <span><code>--color-primario</code> · #1f6f54</span>
+          </div>
+        </div>
+        <div class="muestra-color">
+          <div class="muestra-bloque bg-secundario"></div>
+          <div class="muestra-info">
+            <strong>Secundario</strong>
+            <span><code>--color-secundario</code> · #3b556e</span>
+          </div>
+        </div>
+        <div class="muestra-color">
+          <div class="muestra-bloque bg-exito"></div>
+          <div class="muestra-info">
+            <strong>Éxito</strong>
+            <span><code>--color-exito</code> · #1e7447</span>
+          </div>
+        </div>
+        <div class="muestra-color">
+          <div class="muestra-bloque bg-advertencia"></div>
+          <div class="muestra-info">
+            <strong>Advertencia</strong>
+            <span><code>--color-advertencia</code> · #945604</span>
+          </div>
+        </div>
+        <div class="muestra-color">
+          <div class="muestra-bloque bg-error"></div>
+          <div class="muestra-info">
+            <strong>Error / Peligro</strong>
+            <span><code>--color-error</code> · #b32626</span>
+          </div>
+        </div>
+        <div class="muestra-color">
+          <div class="muestra-bloque bg-info"></div>
+          <div class="muestra-info">
+            <strong>Informativo</strong>
+            <span><code>--color-info</code> · #1b5c85</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion-kit card" aria-labelledby="titulo-tipografia">
+      <div class="card-encabezado">
+        <h2 id="titulo-tipografia">Escala tipográfica base</h2>
+        <span class="texto-suave"><code>--fuente-base</code> (sans-serif del sistema)</span>
+      </div>
+      <div class="card-cuerpo">
+        <p class="muestra-h1">Encabezado H1 — Título principal (1.85rem)</p>
+        <p class="muestra-h2">Encabezado H2 — Sección del sistema (1.45rem)</p>
+        <p class="muestra-h3">Encabezado H3 — Subtítulo o tarjeta (1.15rem)</p>
+        <p>Párrafo base (1rem / 16px, interlineado 1.58) pensado para lecturas cómodas en escritorio y móvil.</p>
+        <p class="texto-suave">Texto secundario (0.88rem) para notas de ayuda, fechas y metadatos complementarios.</p>
+      </div>
+    </section>
+
+    <section id="botones" class="seccion-kit card" aria-labelledby="titulo-botones">
+      <div class="card-encabezado">
+        <h2 id="titulo-botones">2. Botones interactivos</h2>
+        <span class="texto-suave">Estados <code>:hover</code>, <code>:focus</code>, <code>:active</code> y <code>:disabled</code></span>
+      </div>
+      <div class="card-cuerpo">
+        <p class="texto-suave">
+          Pasa el cursor o navega con la tecla Tab para comprobar el cambio de color y el halo de foco.
+        </p>
+        <div class="fila-acciones">
+          <button type="button" class="btn btn-primario">Registrar rescate</button>
+          <button type="button" class="btn btn-secundario">Consultar casos</button>
+          <button type="button" class="btn btn-peligro">Cancelar reporte</button>
+          <button type="button" class="btn btn-contorno">Limpiar filtros</button>
+          <button type="button" class="btn btn-primario" disabled>Deshabilitado</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="formularios" class="seccion-kit card" aria-labelledby="titulo-form">
+      <div class="card-encabezado">
+        <h2 id="titulo-form">3. Controles de formulario</h2>
+        <span class="texto-suave">Clase común <code>.campo-control</code> con sombreado en <code>:focus</code></span>
+      </div>
+      <div class="card-cuerpo">
+        <form action="#formularios" method="get">
+          <fieldset class="grupo-fieldset">
+            <legend>Vista previa de campos</legend>
+            <div class="rejilla-form-demo">
+              <div class="grupo-campo">
+                <label class="campo-etiqueta" for="demo-nombre">Nombre o título del caso</label>
+                <input class="campo-control" type="text" id="demo-nombre" name="nombre" placeholder="Ej. Luna — cachorra herida">
+                <span class="campo-ayuda">Usa una referencia corta para ubicar rápido el reporte.</span>
+              </div>
+              <div class="grupo-campo">
+                <label class="campo-etiqueta" for="demo-categoria">Categoría del animal</label>
+                <select class="campo-control" id="demo-categoria" name="categoria">
+                  <option value="">Seleccione una opción</option>
+                  <option value="perro">Perro</option>
+                  <option value="gato">Gato</option>
+                  <option value="fauna-silvestre">Fauna Silvestre</option>
+                </select>
+              </div>
+              <div class="grupo-campo">
+                <label class="campo-etiqueta" for="demo-fecha">Fecha del aviso</label>
+                <input class="campo-control" type="date" id="demo-fecha" name="fecha">
+              </div>
+              <div class="grupo-campo">
+                <label class="campo-etiqueta" for="demo-correo">Correo de contacto</label>
+                <input class="campo-control" type="email" id="demo-correo" name="correo" placeholder="nombre@correo.com">
+              </div>
+            </div>
+            <div class="grupo-campo mt-4">
+              <label class="campo-etiqueta" for="demo-detalle">Descripción breve</label>
+              <textarea class="campo-control" id="demo-detalle" name="detalle" rows="3" placeholder="Indica referencias del lugar y estado visible del animal."></textarea>
+            </div>
+          </fieldset>
+          <fieldset class="grupo-fieldset">
+            <legend>Urgencia médica</legend>
+            <div class="opciones-radio">
+              <label class="opcion-radio" for="demo-alta">
+                <input type="radio" id="demo-alta" name="demo-urgencia" value="alta" checked>
+                <span>Alta</span>
+              </label>
+              <label class="opcion-radio" for="demo-media">
+                <input type="radio" id="demo-media" name="demo-urgencia" value="media">
+                <span>Media</span>
+              </label>
+              <label class="opcion-radio" for="demo-baja">
+                <input type="radio" id="demo-baja" name="demo-urgencia" value="baja">
+                <span>Baja</span>
+              </label>
+            </div>
+          </fieldset>
+          <div class="fila-acciones">
+            <button type="submit" class="btn btn-primario">Probar envío</button>
+            <button type="reset" class="btn btn-secundario">Restablecer</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="tarjetas" class="seccion-kit" aria-labelledby="titulo-tarjetas">
+      <h2 id="titulo-tarjetas">4. Tarjetas de animales (Cards)</h2>
+      <p class="texto-suave">
+        Contenedores reutilizables con bordes redondeados y <code>box-shadow</code> usando casos reales del proyecto.
+      </p>
+      <div class="rejilla-tarjetas">
+        <article class="card card-interactiva">
+          <div class="card-encabezado">
+            <h3>R001 — Luna</h3>
+            <span class="badge badge-alta">Urgencia alta</span>
+          </div>
+          <div class="card-cuerpo">
+            <p>Perra localizada cerca de la entrada oeste con una lesión leve en la pata delantera.</p>
+            <ul class="card-lista-datos">
+              <li><span class="texto-suave">Categoría</span><strong>Perro</strong></li>
+              <li><span class="texto-suave">Ubicación</span><span>Parque central</span></li>
+              <li><span class="texto-suave">Estado</span><span class="badge badge-alta">Reportado</span></li>
+            </ul>
+          </div>
+          <div class="card-pie">
+            <span class="texto-suave">Sin asignar</span>
+            <button type="button" class="btn btn-primario">Atender</button>
+          </div>
+        </article>
+
+        <article class="card card-interactiva">
+          <div class="card-encabezado">
+            <h3>R002 — Milo</h3>
+            <span class="badge badge-media">Urgencia media</span>
+          </div>
+          <div class="card-cuerpo">
+            <p>Gato joven en observación veterinaria por deshidratación moderada y control general.</p>
+            <ul class="card-lista-datos">
+              <li><span class="texto-suave">Categoría</span><strong>Gato</strong></li>
+              <li><span class="texto-suave">Ubicación</span><span>Barrio norte</span></li>
+              <li><span class="texto-suave">Estado</span><span class="badge badge-media">En Tratamiento</span></li>
+            </ul>
+          </div>
+          <div class="card-pie">
+            <span class="texto-suave">Veterinario 1</span>
+            <button type="button" class="btn btn-secundario">Ver ficha</button>
+          </div>
+        </article>
+
+        <article class="card card-interactiva">
+          <div class="card-encabezado">
+            <h3>R003 — Iguana</h3>
+            <span class="badge badge-media">Urgencia media</span>
+          </div>
+          <div class="card-cuerpo">
+            <p>Ejemplar resguardado en zona urbana. No entra a adopción; se prepara su reubicación segura.</p>
+            <ul class="card-lista-datos">
+              <li><span class="texto-suave">Categoría</span><strong>Fauna Silvestre</strong></li>
+              <li><span class="texto-suave">Ubicación</span><span>Zona del río</span></li>
+              <li><span class="texto-suave">Estado</span><span class="badge badge-info">Rescatado</span></li>
+            </ul>
+          </div>
+          <div class="card-pie">
+            <span class="texto-suave">Voluntario 1</span>
+            <button type="button" class="btn btn-contorno">Seguimiento</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div id="alertas" class="seccion-kit rejilla-dos-col">
+      <article class="card">
+        <div class="card-encabezado">
+          <h2 id="titulo-alertas">5. Badges de urgencia y estado</h2>
+        </div>
+        <div class="card-cuerpo">
+          <h3>Por nivel de urgencia</h3>
+          <div class="fila-acciones mb-4">
+            <span class="badge badge-alta">Alta</span>
+            <span class="badge badge-media">Media</span>
+            <span class="badge badge-baja">Baja</span>
+          </div>
+          <h3>Por estado del caso</h3>
+          <div class="fila-acciones">
+            <span class="badge badge-alta">Reportado</span>
+            <span class="badge badge-info">Rescatado</span>
+            <span class="badge badge-media">En Tratamiento</span>
+            <span class="badge badge-neutro">Adopción</span>
+            <span class="badge badge-baja">Adoptado</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-encabezado">
+          <h2>Avisos del sistema (Alertas)</h2>
+        </div>
+        <div class="card-cuerpo">
+          <div class="alerta alerta-error" role="alert"><strong>Alta prioridad:</strong> El caso R001 aún no tiene voluntario asignado.</div>
+          <div class="alerta alerta-advertencia" role="status"><strong>Recordatorio:</strong> La fauna silvestre no se ofrece en adopción.</div>
+          <div class="alerta alerta-info" role="status"><strong>Seguimiento:</strong> R003 pasó a revisión previa a liberación.</div>
+          <div class="alerta alerta-exito" role="status"><strong>Completado:</strong> El caso R005 finalizó su proceso de adopción.</div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor">
+      <p>Steven Alejandro Ortiz Vite — Actividad #5 · Librería de Componentes UI (CSS3 puro) · UTM 2026-2</p>
+    </div>
+  </footer>
+</body>
+</html>
