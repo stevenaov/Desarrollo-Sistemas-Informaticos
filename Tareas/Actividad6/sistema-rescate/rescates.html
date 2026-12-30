@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rescates - Rescate de animales</title>
+  <link rel="stylesheet" href="../../Actividad5/ui-kit/style.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+</head>
+<body>
+  <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido</a>
+
+  <header class="encabezado-sitio">
+    <div class="contenedor encabezado-interior">
+      <a class="marca" href="index.html">
+        <img class="marca-logo" src="assets/img/logo.svg" alt="Logo del refugio: huella de un animal" width="46" height="46">
+        <span>
+          <strong class="marca-titulo">Rescate y adopción de animales</strong>
+          <span class="marca-subtitulo">Panel de control del refugio</span>
+        </span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-lista">
+          <li><a class="nav-enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav-enlace" href="reportar.html">Reportar</a></li>
+          <li><a class="nav-enlace" href="rescates.html" aria-current="page">Rescates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="contenedor">
+    <section aria-labelledby="titulo-listado">
+      <div class="barra-listado">
+        <div>
+          <h1 id="titulo-listado">Listado de rescates</h1>
+          <p class="texto-suave">Seguimiento de casos por categoría, nivel de urgencia, estado y responsable.</p>
+        </div>
+        <a class="btn btn-primario" href="reportar.html">Reportar un animal</a>
+      </div>
+
+      <article class="card">
+        <div class="card-encabezado">
+          <h2>Casos del refugio</h2>
+          <span class="badge badge-neutro">5 registros</span>
+        </div>
+        <div class="card-cuerpo">
+          <div class="tabla-envoltura">
+            <table class="tabla tabla-responsiva">
+              <caption>Casos registrados en el sistema de control de rescates y adopciones</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Caso</th>
+                  <th scope="col">Nombre</th>
+                  <th scope="col">Categoría</th>
+                  <th scope="col">Urgencia</th>
+                  <th scope="col">Ubicación</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col">Responsable</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" data-label="Caso"><code>R001</code></th>
+                  <td data-label="Nombre"><strong>Luna</strong></td>
+                  <td data-label="Categoría">Perro</td>
+                  <td data-label="Urgencia"><span class="badge badge-alta">Alta</span></td>
+                  <td data-label="Ubicación">Parque central</td>
+                  <td data-label="Estado"><span class="badge badge-alta">Reportado</span></td>
+                  <td data-label="Responsable">Sin asignar</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="Caso"><code>R002</code></th>
+                  <td data-label="Nombre"><strong>Milo</strong></td>
+                  <td data-label="Categoría">Gato</td>
+                  <td data-label="Urgencia"><span class="badge badge-media">Media</span></td>
+                  <td data-label="Ubicación">Barrio norte</td>
+                  <td data-label="Estado"><span class="badge badge-media">En Tratamiento</span></td>
+                  <td data-label="Responsable">Veterinario 1</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="Caso"><code>R003</code></th>
+                  <td data-label="Nombre"><strong>Iguana</strong></td>
+                  <td data-label="Categoría">Fauna Silvestre</td>
+                  <td data-label="Urgencia"><span class="badge badge-media">Media</span></td>
+                  <td data-label="Ubicación">Zona del río</td>
+                  <td data-label="Estado"><span class="badge badge-info">Rescatado</span></td>
+                  <td data-label="Responsable">Voluntario 1</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="Caso"><code>R004</code></th>
+                  <td data-label="Nombre"><strong>Nina</strong></td>
+                  <td data-label="Categoría">Gato</td>
+                  <td data-label="Urgencia"><span class="badge badge-baja">Baja</span></td>
+                  <td data-label="Ubicación">Sector sur</td>
+                  <td data-label="Estado"><span class="badge badge-neutro">Adopción</span></td>
+                  <td data-label="Responsable">Voluntario 2</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="Caso"><code>R005</code></th>
+                  <td data-label="Nombre"><strong>Max</strong></td>
+                  <td data-label="Categoría">Perro</td>
+                  <td data-label="Urgencia"><span class="badge badge-baja">Baja</span></td>
+                  <td data-label="Ubicación">Barrio oeste</td>
+                  <td data-label="Estado"><span class="badge badge-baja">Adoptado</span></td>
+                  <td data-label="Responsable">Voluntario 3</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="leyenda-estados" role="group" aria-label="Leyenda de niveles de urgencia">
+            <span class="texto-suave">Urgencia:</span>
+            <span class="badge badge-alta">Alta</span>
+            <span class="badge badge-media">Media</span>
+            <span class="badge badge-baja">Baja</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card nota-accion">
+        <div class="card-cuerpo fila-acciones nota-accion-cuerpo">
+          <div>
+            <h3>Nuevo reporte</h3>
+            <p class="texto-suave">¿Encontraste un animal que necesita asistencia o resguardo?</p>
+          </div>
+          <a class="btn btn-primario" href="reportar.html">Registrar caso</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor pie-interior">
+      <p>Steven Alejandro Ortiz Vite</p>
+      <p>Sistema de Control de Rescate y Adopción Animal — UTM 2026-2</p>
+    </div>
+  </footer>
+</body>
+</html>
