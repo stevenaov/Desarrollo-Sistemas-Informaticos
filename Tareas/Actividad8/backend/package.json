@@ -1,0 +1,22 @@
+{
+  "name": "sistema-rescate-backend",
+  "version": "1.0.0",
+  "description": "API RESTful del Sistema de Control de Rescate y Adopción Animal (DSI — UTM 2026-2, Actividad #8)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/rescates.test.js"
+  },
+  "author": "Steven Alejandro Ortiz Vite",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

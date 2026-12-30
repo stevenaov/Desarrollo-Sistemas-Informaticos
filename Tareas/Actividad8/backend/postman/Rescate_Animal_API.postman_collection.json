@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "Sistema de Control de Rescate Animal — API REST (DSI Act. #8)",
+    "description": "Colección de pruebas CRUD para el backend de Rescate y Adopción Animal (Steven Alejandro Ortiz Vite — UTM 2026-2).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" },
+    { "key": "rescateId", "value": "6" }
+  ],
+  "item": [
+    {
+      "name": "1. Health Check (GET /health)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/health"
+      }
+    },
+    {
+      "name": "2. Listar todos los rescates (GET /rescates)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/rescates"
+      }
+    },
+    {
+      "name": "3. Consultar rescate por ID (GET /rescates/1)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/rescates/1"
+      }
+    },
+    {
+      "name": "4. Registrar nuevo rescate (POST /rescates)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Rocky — Cachorro rescatado en Av. Universitaria\",\n  \"descripcion\": \"Cachorro mestizo de 4 meses con leve deshidratación, resguardado por voluntarios.\",\n  \"categoria\": \"Perro\",\n  \"urgencia\": \"Alta\",\n  \"estado\": \"Rescatado\",\n  \"ubicacion\": \"Av. Universitaria y calle 12\",\n  \"fecha_reporte\": \"2026-12-30\",\n  \"responsable\": \"Veterinario 2\",\n  \"reportante_nombre\": \"Steven Ortiz\",\n  \"reportante_correo\": \"sortiz8362@utm.edu.ec\"\n}"
+        },
+        "url": "{{baseUrl}}/rescates"
+      }
+    },
+    {
+      "name": "5. Actualizar expediente (PUT /rescates/{{rescateId}})",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"estado\": \"En Tratamiento\",\n  \"urgencia\": \"Media\",\n  \"responsable\": \"Dra. Morales\"\n}"
+        },
+        "url": "{{baseUrl}}/rescates/{{rescateId}}"
+      }
+    },
+    {
+      "name": "6. Eliminar expediente (DELETE /rescates/{{rescateId}})",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{baseUrl}}/rescates/{{rescateId}}"
+      }
+    }
+  ]
+}
